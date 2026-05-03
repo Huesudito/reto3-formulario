@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Registro de la persona Usuaria</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+    <h1 id="titulo">Registro de la persona Usuaria</h1>
+
+    <div class="formulario">
+        <form>
+
+            <label>Nombre:</label>
+            <input type="text" name="nombre" required>
+
+            <label>Apellido:</label>
+            <input type="text" name="apellido" required>
+
+            <label>Correo Electrónico:</label>
+            <input type="email" name="correo" required>
+
+            <label>Contraseña:</label>
+            <input type="password" name="password" required>
+
+            <label>Descripción:</label>
+            <textarea name="descripcion"></textarea>
+
+            <label>Intereses:</label>
+            <div class="checkbox">
+                <input type="checkbox"> Tecnología
+                <input type="checkbox"> Arte
+                <input type="checkbox"> Deporte
+            </div>
+
+            <input type="submit" value="Registrarse">
+
+        </form>
+    </div>
+
+</body>
+</html>

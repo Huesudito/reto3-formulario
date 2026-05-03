@@ -1,0 +1,51 @@
+body {
+    background-color: #5d0edc;
+    font-family: Arial, sans-serif;
+    margin: 0;
+}
+
+#titulo {
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+.formulario {
+    background: white;
+    width: 40%;
+    margin: 30px auto;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0px 6px 15px rgba(0,0,0,0.3);
+}
+
+label {
+    display: block;
+    margin-top: 10px;
+    font-weight: bold;
+}
+
+input, textarea {
+    width: 100%;
+    padding: 8px;
+    margin-top: 5px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+.checkbox {
+    margin-top: 10px;
+}
+
+input[type="submit"] {
+    background-color: #5d0edc;
+    color: white;
+    border: none;
+    padding: 10px;
+    margin-top: 15px;
+    cursor: pointer;
+}
+
+input[type="submit"]:hover {
+    background-color: #4a0bb5;
+}
