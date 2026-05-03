@@ -37,6 +37,20 @@ input, textarea {
     margin-top: 10px;
 }
 
+.checkbox label {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 5px;
+    font-weight: normal;
+}
+
+.checkbox input[type="checkbox"] {
+    width: 16px;
+    height: 16px;
+    cursor: pointer;
+}
+
 input[type="submit"] {
     background-color: #5d0edc;
     color: white;
